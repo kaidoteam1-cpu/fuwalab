@@ -1,0 +1,8 @@
+/* 
+  Ce fichier est requis par Next.js.
+  Ton vrai CSS est dans /public/assets/css/styles.css
+  et est chargé directement dans app/layout.js via <link>
+*/
+* {
+  box-sizing: border-box;
+}
